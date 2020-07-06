@@ -1,0 +1,1 @@
+Kazan is an application that aims to enable amateur musicians to discover audio tracks they would like to jam to.
